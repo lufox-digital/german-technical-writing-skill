@@ -5,7 +5,7 @@ license: "(MIT AND CC-BY-SA-4.0). See LICENSE-MIT and LICENSE-CC-BY-SA-4.0"
 compatibility: "Language-only skill. No runtime dependencies."
 metadata:
   author: Lufox Digital GmbH
-  version: "1.6.2"
+  version: "1.6.3"
   repository: https://github.com/lufox-digital/german-technical-writing-skill
 allowed-tools: Read
 ---
