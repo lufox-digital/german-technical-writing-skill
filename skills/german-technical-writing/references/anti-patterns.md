@@ -246,8 +246,9 @@ vocabulary, which is exactly what a self-check aimed at imagery lets through.
 
 **The vivid one.** „Torlage“ for a merge gate — built from *Tor* = gate, but *Torlage*
 in German is a scoring chance in football. It was used repeatedly in status reports
-before anyone asked what it meant. „Alle Bedingungen fürs Zusammenführen“ says it and
-needs no decoding.
+before anyone asked what it meant. „Gate“ is the established word in German IT texts:
+„Das Gate ist offen“ says it and needs no decoding. Do not translate the word and do
+not paraphrase it.
 
 **The dry one.** „Intent-Defekt“ for a piece of code that did nothing while its comment
 claimed it protected something. Sober, technical-looking, built from two real words —
@@ -291,7 +292,7 @@ This file catalogues **four distinct failure modes**, and over-applying one driv
 1. **Anglicism (verbs):** keeping English when German is canonical. *Test failt* → *schlägt fehl*. *Fehler triggern* → *Fehler auslösen*. The verb tables above target this.
 2. **Calque (compound nouns, collocations, idioms):** translating English word-by-word when the loanword or a different German structure is canonical. *Wurzelursache* → *Root Cause*. *blockiert auf* → *wartet auf*. The calque tables above target this.
 3. **Amtsdeutsch over-polish:** fleeing both traps into stiff officialese (*Datenbestand*, *Es handelt sich um*, Funktionsverbgefüge, passive chains). The table above targets this.
-4. **Translating what has to stay literal:** field names, API values, flags and status constants are quoted material, not vocabulary — rendering `CLEAN` as *FERTIG* names a state the system never emits. „Identifiers are values, not vocabulary“ above targets this, together with its twin, inventing a term (*Torlage*, *Intent-Defekt*) where a plain description would do.
+4. **Translating what has to stay literal:** field names, API values, flags and status constants are quoted material, not vocabulary — rendering `CLEAN` as *FERTIG* names a state the system never emits. „Identifiers are values, not vocabulary“ above targets this, together with its twin, inventing a term. *Torlage* stands where the established word *Gate* belongs. *Intent-Defekt* stands where a plain description belongs.
 
 All four disciplines apply simultaneously. The first three form a chain of over-correction: writers who absorb only the first drift into the second, and those who absorb the first two drift into the third. The fourth is independent of that chain — it catches writers who have learned to translate well and then translate something that was never language to begin with.
 
